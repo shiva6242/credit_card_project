@@ -1,5 +1,8 @@
 # 💳 Credit Card Customer Segmentation
 
+## 🚀 Live Demo
+https://creditcardproject.streamlit.app/
+
 An end-to-end Data Science project that performs customer segmentation using unsupervised learning techniques.
 
 ## 🧠 Problem Statement
